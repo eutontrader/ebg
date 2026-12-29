@@ -1,0 +1,33 @@
+[
+  {
+    "id": "free",
+    "name": "Free Tier",
+    "priceMonthly": "$0",
+    "priceAnnual": "$0",
+    "audience": "All",
+    "features": ["Topic summaries", "Starter worked examples", "Sample quizzes", "Outbound cxc.org links"],
+    "ctaLabel": "Start Free",
+    "ctaHref": "/onboarding/student"
+  },
+  {
+    "id": "student-pro",
+    "name": "Student Pro",
+    "priceMonthly": "$9/mo",
+    "priceAnnual": "$79/yr",
+    "audience": "Student",
+    "highlighted": true,
+    "features": ["Full original question banks", "Unlimited interactive sandboxes", "PDF worksheets + separate solution keys", "CK/AK/R & IT readiness analytics"],
+    "ctaLabel": "Upgrade Student Pro",
+    "ctaHref": "/pricing?plan=student-pro"
+  },
+  {
+    "id": "teacher-pro",
+    "name": "Teacher Pro / School",
+    "priceMonthly": "$19/mo",
+    "priceAnnual": "$169/yr",
+    "audience": "Teacher",
+    "features": ["All 5E lesson plans", "Tier 1 & Tier 2 editable sheets", "Classroom Projector Mode", "Seat & SBA rubric management"],
+    "ctaLabel": "Get Teacher License",
+    "ctaHref": "/onboarding/teacher"
+  }
+]

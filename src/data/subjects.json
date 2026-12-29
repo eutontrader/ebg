@@ -1,0 +1,22 @@
+[
+  {
+    "slug": "csec-mathematics",
+    "name": "CSEC® Mathematics",
+    "syllabusCode": "CXC 05/G/SYLL 16",
+    "examWindow": "May–June 2027",
+    "accent": "emerald",
+    "summary": "Three 65-hour modules covering Number Theory, Consumer Arithmetic, Sets, Measurement, Algebra, Statistics, Geometry/Trigonometry, and Vectors/Matrices.",
+    "papers": ["Paper 01 (MCQ)", "Paper 02 (Structured)", "Paper 031 (SBA)", "Paper 032 (Alternative)"],
+    "profiles": ["CK", "AK", "R"]
+  },
+  {
+    "slug": "csec-information-technology",
+    "name": "CSEC® Information Technology",
+    "syllabusCode": "CXC 30/G/SYLL 17",
+    "examWindow": "Current CSEC® Cycle",
+    "accent": "teal",
+    "summary": "Eight sections spanning Fundamentals, Networks, ICT Impact, Productivity Suites, Web Design, Databases, Problem-Solving, and Program Implementation.",
+    "papers": ["Paper 01 (MCQ)", "Paper 02 (Structured)", "Paper 031 (5-Part SBA)", "Paper 032 (Practical Alt)"],
+    "profiles": ["Theory", "Productivity Tools", "Problem-Solving & Programming"]
+  }
+]

@@ -1,0 +1,119 @@
+{
+  "slug": "csec-information-technology",
+  "title": "CSEC® Information Technology",
+  "syllabusCode": "CXC 30/G/SYLL 17",
+  "examWindow": "Current CSEC® Cycle",
+  "tracks": [
+    { "id": "regular_sba_031", "label": "Regular / 5-Part SBA Track", "paperCode": "Paper 031" },
+    { "id": "private_alt_032", "label": "Private Practical Track", "paperCode": "Paper 032" }
+  ],
+  "profiles": ["Theory", "Productivity Tools", "Problem-Solving & Programming"],
+  "sbaSummary": {
+    "title": "IT SBA (5-Component Practical Portfolio)",
+    "format": "Word Processing, Spreadsheet, Database, Web/Presentation, Programming",
+    "components": [
+      "1. Word-Processing Report & Mail Merge",
+      "2. Spreadsheet Model, Formulas & Charts",
+      "3. Relational Database (Tables, Queries, Forms, Reports)",
+      "4. Web Page / Presentation Artifact",
+      "5. Problem-Solving Algorithm & Program Implementation"
+    ]
+  },
+  "modules": [
+    {
+      "slug": "section-1-fundamentals",
+      "title": "Section 1: Computer Fundamentals and Information Processing",
+      "topics": [
+        {
+          "slug": "ipos-storage-validation",
+          "title": "Hardware, IPOS, Storage & Data Validation",
+          "freePreview": true,
+          "objectives": [
+            { "code": "IT1.1", "summary": "Distinguish validation from verification and compare local vs. cloud storage." }
+          ],
+          "conceptSummary": "Validation checks reasonableness on entry (range, type, presence); verification confirms accuracy after transfer.",
+          "formulas": [
+            { "label": "Storage Scale", "notation": "$$1\\text{ KB} \\approx 1024\\text{ B},\\ 1\\text{ MB} \\approx 1024\\text{ KB}$$", "note": "Check binary vs. decimal prefixes." }
+          ],
+          "sandboxType": "base_converter",
+          "workedExamples": [
+            {
+              "id": "it-ex-1",
+              "title": "Validation vs. Double-Entry Verification",
+              "difficulty": "Foundation",
+              "profileTag": "Theory",
+              "problem": "A payroll form rejects an age of 150. Which control triggered?",
+              "steps": [
+                { "stepNumber": 1, "expression": "Range Check (Validation)", "rationale": "Tests whether input falls within [16, 75].", "examTrap": "Do not confuse range checks with verification—typing 51 instead of 15 still passes a range check." }
+              ],
+              "finalAnswer": "Range Check (Validation)"
+            }
+          ],
+          "quiz": [
+            {
+              "id": "iq1",
+              "prompt": "Confirming a password by typing it twice is an example of:",
+              "options": ["Verification", "Range check", "Defragmentation", "Encryption"],
+              "correctIndex": 0,
+              "explanation": "Re-entry checks consistency between two copies."
+            }
+          ],
+          "resources": [
+            { "id": "ir1", "title": "Data Integrity & Storage Worksheet", "type": "worksheet_pdf", "proOnly": true, "summary": "Scenario drills." }
+          ],
+          "officialLinks": [{ "label": "CXC® Official Website", "url": "https://www.cxc.org/", "category": "Syllabus Info" }]
+        }
+      ]
+    },
+    {
+      "slug": "section-2-networks-web",
+      "title": "Section 2: Computer Networks and Web Technologies",
+      "topics": [{ "slug": "lan-wan-protocols", "title": "LAN, WAN, Topologies & Web Protocols", "objectives": [], "conceptSummary": "Compare client-server architectures, HTTPS, and wireless security.", "formulas": [], "sandboxType": "base_converter", "workedExamples": [], "quiz": [], "resources": [], "officialLinks": [] }]
+    },
+    {
+      "slug": "section-3-social-economic-impact",
+      "title": "Section 3: Social and Economic Impact of ICT",
+      "topics": [{ "slug": "cybersecurity-careers", "title": "Cybersecurity, Misuse, Automation & Careers", "objectives": [], "conceptSummary": "Evaluate phishing, malware countermeasures, and workforce shifts.", "formulas": [], "sandboxType": "base_converter", "workedExamples": [], "quiz": [], "resources": [], "officialLinks": [] }]
+    },
+    {
+      "slug": "section-4-word-web",
+      "title": "Section 4: Word-Processing and Web Page Design",
+      "topics": [{ "slug": "toc-mail-merge-html", "title": "TOC, Mail Merge, Forms & Accessible HTML", "objectives": [], "conceptSummary": "Structure long documents and semantic links.", "formulas": [], "sandboxType": "base_converter", "workedExamples": [], "quiz": [], "resources": [], "officialLinks": [] }]
+    },
+    {
+      "slug": "section-5-spreadsheets",
+      "title": "Section 5: Spreadsheets",
+      "topics": [{ "slug": "functions-pivots-linking", "title": "Absolute Addressing, IF/VLOOKUP & Pivot Tables", "objectives": [], "conceptSummary": "Use `$A$1` references and cross-sheet summaries.", "formulas": [], "sandboxType": "base_converter", "workedExamples": [], "quiz": [], "resources": [], "officialLinks": [] }]
+    },
+    {
+      "slug": "section-6-databases",
+      "title": "Section 6: Database Management",
+      "topics": [{ "slug": "keys-relationships-queries", "title": "Primary/Foreign Keys, Normalization & Queries", "objectives": [], "conceptSummary": "Enforce referential integrity across tables.", "formulas": [], "sandboxType": "base_converter", "workedExamples": [], "quiz": [], "resources": [], "officialLinks": [] }]
+    },
+    {
+      "slug": "section-7-problem-solving",
+      "title": "Section 7: Problem-Solving and Program Design",
+      "topics": [
+        {
+          "slug": "pseudocode-flowcharts-trace-tables",
+          "title": "Pseudocode, Flowcharts & Trace Tables",
+          "objectives": [
+            { "code": "IT7.4", "summary": "Dry-run loops using structured trace tables." }
+          ],
+          "conceptSummary": "Track variable mutations iteration by iteration before writing code.",
+          "formulas": [],
+          "sandboxType": "trace_table",
+          "workedExamples": [],
+          "quiz": [],
+          "resources": [],
+          "officialLinks": []
+        }
+      ]
+    },
+    {
+      "slug": "section-8-program-implementation",
+      "title": "Section 8: Program Implementation",
+      "topics": [{ "slug": "syntax-testing-documentation", "title": "Compilation, Control Structures & Test Plans", "objectives": [], "conceptSummary": "Separate syntax, runtime, and logic errors.", "formulas": [], "sandboxType": "base_converter", "workedExamples": [], "quiz": [], "resources": [], "officialLinks": [] }]
+    }
+  ]
+}

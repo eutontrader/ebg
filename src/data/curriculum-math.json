@@ -1,0 +1,168 @@
+{
+  "slug": "csec-mathematics",
+  "title": "CSEC® Mathematics",
+  "syllabusCode": "CXC 05/G/SYLL 16",
+  "examWindow": "May–June 2027",
+  "tracks": [
+    { "id": "regular_sba_031", "label": "Regular / SBA Track", "paperCode": "Paper 031" },
+    { "id": "private_alt_032", "label": "Private Candidate Track", "paperCode": "Paper 032" }
+  ],
+  "profiles": ["CK", "AK", "R"],
+  "sbaSummary": {
+    "title": "Mathematics SBA (1,000-Word Project Guide)",
+    "format": "Target ~1,000 words (excluding tables/diagrams)",
+    "components": [
+      "Project Title & Clear Problem Statement",
+      "Data Collection Method & Raw Data",
+      "Presentation of Data (Charts/Tables)",
+      "Analysis, Calculations & Mathematical Findings",
+      "Conclusion, Limitations & Recommendations"
+    ]
+  },
+  "modules": [
+    {
+      "slug": "module-1-fundamentals",
+      "title": "Module 1: Fundamentals of Secondary Level Mathematics",
+      "hours": 65,
+      "credits": 1.0,
+      "topics": [
+        {
+          "slug": "number-theory-and-bases",
+          "title": "Number Theory, Bases & Computation",
+          "freePreview": true,
+          "objectives": [
+            { "code": "M1.1", "summary": "Convert numbers across bases 2, 4, 8, and 10 accurately." },
+            { "code": "M1.2", "summary": "Apply HCF, LCM, scientific notation, and significant figures." }
+          ],
+          "conceptSummary": "Positional bases scale each digit by $b^n$. For CSEC® computation, verify rounding rules and units before combining ratios, rates, or consumer arithmetic terms.",
+          "formulas": [
+            { "label": "Base-b Expansion", "notation": "$$N = \\sum d_i b^i$$", "note": "Digits satisfy $0 \\le d_i < b$." },
+            { "label": "Simple Interest", "notation": "$$I = \\frac{PRT}{100}$$", "note": "Time $T$ in years." }
+          ],
+          "sandboxType": "base_converter",
+          "workedExamples": [
+            {
+              "id": "math-ex-1",
+              "title": "Converting Binary $11011_2$ to Base 10",
+              "difficulty": "Foundation",
+              "profileTag": "AK",
+              "problem": "Convert $(11011)_2$ to base 10.",
+              "steps": [
+                { "stepNumber": 1, "expression": "$1(2^4) + 1(2^3) + 0(2^2) + 1(2^1) + 1(2^0)$", "rationale": "Assign place values from right to left.", "examTrap": "Do not start exponents at 1; the rightmost digit is $2^0 = 1$." },
+                { "stepNumber": 2, "expression": "$16 + 8 + 0 + 2 + 1 = 27$", "rationale": "Sum active powers of 2.", "examTrap": "Double-check zero-bits so positions do not shift." }
+              ],
+              "finalAnswer": "27₁₀"
+            }
+          ],
+          "quiz": [
+            {
+              "id": "mq1",
+              "prompt": "What is $(1010)_2$ in base 10?",
+              "options": ["8", "10", "12", "14"],
+              "correctIndex": 1,
+              "explanation": "$1(8) + 0(4) + 1(2) + 0(1) = 10$."
+            }
+          ],
+          "resources": [
+            { "id": "mr1", "title": "Number Bases Practice Worksheet (PDF)", "type": "worksheet_pdf", "proOnly": true, "summary": "20 original CSEC-style items." },
+            { "id": "mr2", "title": "Number Bases Solution Key (PDF)", "type": "solution_key_pdf", "proOnly": true, "summary": "Separate step-by-step worked key." }
+          ],
+          "officialLinks": [
+            { "label": "CXC® Official Website", "url": "https://www.cxc.org/", "category": "Syllabus Info" },
+            { "label": "Official CXC® Store", "url": "https://www.cxc.org/store/", "category": "Official Store" }
+          ]
+        },
+        {
+          "slug": "consumer-arithmetic-sets-algebra-1",
+          "title": "Consumer Arithmetic, Sets, Measurement & Algebra 1",
+          "objectives": [
+            { "code": "M1.4", "summary": "Solve Venn diagram set problems and simplify linear expressions." }
+          ],
+          "conceptSummary": "Use inclusion-exclusion for overlapping sets and isolate variables with inverse operations.",
+          "formulas": [
+            { "label": "Set Union", "notation": "$$n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$$", "note": "Prevents double counting." }
+          ],
+          "sandboxType": "quadratic_check",
+          "workedExamples": [
+            {
+              "id": "math-ex-2",
+              "title": "Solving a Linear Equation with Brackets",
+              "difficulty": "Standard",
+              "profileTag": "R",
+              "problem": "Solve $3(2x - 1) = 2x + 9$.",
+              "steps": [
+                { "stepNumber": 1, "expression": "$6x - 3 = 2x + 9$", "rationale": "Expand left-hand bracket.", "examTrap": "Distribute across every term inside parentheses." },
+                { "stepNumber": 2, "expression": "$4x = 12 \\Rightarrow x = 3$", "rationale": "Collect like terms and divide by 4." }
+              ],
+              "finalAnswer": "x = 3",
+              "proOnly": true
+            }
+          ],
+          "quiz": [
+            {
+              "id": "mq2",
+              "prompt": "If $n(A)=15$, $n(B)=12$, and $n(A \\cap B)=5$, what is $n(A \\cup B)$?",
+              "options": ["22", "27", "32", "17"],
+              "correctIndex": 0,
+              "explanation": "$15 + 12 - 5 = 22$."
+            }
+          ],
+          "resources": [
+            { "id": "mr3", "title": "Module 1 Algebra & Sets Worksheet", "type": "worksheet_pdf", "proOnly": true, "summary": "Structured drills." }
+          ],
+          "officialLinks": [
+            { "label": "CXC® Official Website", "url": "https://www.cxc.org/", "category": "Syllabus Info" }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "module-2-intermediate",
+      "title": "Module 2: Intermediate Secondary Level Mathematics",
+      "hours": 65,
+      "credits": 1.0,
+      "topics": [
+        {
+          "slug": "statistics-1-algebra-2-trig-1",
+          "title": "Statistics 1, Quadratics, Functions 1, Trig 1 & Vectors 1",
+          "objectives": [
+            { "code": "M2.1", "summary": "Compute mean, median, mode, and basic probability." }
+          ],
+          "conceptSummary": "Compare central tendency against skewness; factor quadratics before solving roots.",
+          "formulas": [
+            { "label": "Quadratic Formula", "notation": "$$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$$", "note": "Standard form $ax^2+bx+c=0$." }
+          ],
+          "sandboxType": "quadratic_check",
+          "workedExamples": [],
+          "quiz": [],
+          "resources": [],
+          "officialLinks": [{ "label": "CXC® Official Website", "url": "https://www.cxc.org/", "category": "Syllabus Info" }]
+        }
+      ]
+    },
+    {
+      "slug": "module-3-higher-concepts",
+      "title": "Module 3: Higher Concepts in Secondary Level Mathematics",
+      "hours": 65,
+      "credits": 1.0,
+      "topics": [
+        {
+          "slug": "bearings-circle-theorems-matrices-2",
+          "title": "Statistics 2, Linear Programming, Bearings & 2x2 Matrices",
+          "objectives": [
+            { "code": "M3.6", "summary": "Interpret three-figure bearings and invert $2\\times 2$ matrices." }
+          ],
+          "conceptSummary": "Measure bearings clockwise from True North; check $\\det(M) \\ne 0$ before inverting.",
+          "formulas": [
+            { "label": "Inverse Matrix", "notation": "$$M^{-1} = \\frac{1}{ad-bc}\\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}$$", "note": "Requires non-zero determinant." }
+          ],
+          "sandboxType": "bearing_explorer",
+          "workedExamples": [],
+          "quiz": [],
+          "resources": [],
+          "officialLinks": [{ "label": "CXC® Official Website", "url": "https://www.cxc.org/", "category": "Syllabus Info" }]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "topicSlug": "number-theory-and-bases",
+    "subjectSlug": "csec-mathematics",
+    "departmentName": "MATHEMATICS",
+    "defaultDuration": "60 mins",
+    "nationalGoal": "Develop quantitative literacy and logical reasoning for secondary learners.",
+    "generalObjectives": ["Convert positional numerals accurately between base 2 and base 10."],
+    "specificObjectives": ["Students will convert at least 4 of 5 binary numerals to base 10 with zero place-value errors."],
+    "materials": ["Place-value cards", "Tier 1 Foundation Worksheet", "Tier 2 Challenge Worksheet"],
+    "engage": {
+      "teacherAction": "Display an 8-bit light switch grid and ask how 5 states can be encoded.",
+      "studentAction": "Predict binary combinations and debate why base 2 fits digital circuits."
+    },
+    "explore": {
+      "teacherAction": "Distribute base-2 and base-10 decomposition cards in pairs.",
+      "studentAction": "Match 4-bit strings to powers-of-two sums."
+    },
+    "explain": {
+      "teacherAction": "Demonstrate $N = \\sum d_i b^i$ and highlight the $2^0 = 1$ exam trap.",
+      "studentAction": "Annotate worked notes and correct a deliberately flawed conversion."
+    },
+    "elaborate": {
+      "tier1Support": "Scaffolded weight headers ($8, 4, 2, 1$) above each box.",
+      "tier2Challenge": "Base-4 to base-8 bridge problems and fractional binary.",
+      "groupActivity": "Relay race converting between bases 2, 4, 8, and 10.",
+      "studentAction": "Complete assigned tier worksheet and verify peer checks."
+    },
+    "evaluate": {
+      "teacherAction": "Collect exit tickets and sort misconceptions into CK vs. AK.",
+      "exitTicket": "Convert $(10111)_2$ to base 10 and state the value of the highlighted digit."
+    },
+    "practiceGrid": {
+      "example": "$(110)_2 = 1(4)+1(2)+0(1) = 6$",
+      "problem1": "Convert $(10011)_2$ to base 10.",
+      "problem2": "Convert $19_{10}$ to binary.",
+      "helperGuide": "Powers of 2: 1, 2, 4, 8, 16, 32, 64."
+    }
+  },
+  {
+    "topicSlug": "pseudocode-flowcharts-trace-tables",
+    "subjectSlug": "csec-information-technology",
+    "departmentName": "INFORMATION TECHNOLOGY",
+    "defaultDuration": "60 mins",
+    "nationalGoal": "Build algorithmic thinking and disciplined software testing habits.",
+    "generalObjectives": ["Trace iterative control structures using manual dry runs."],
+    "specificObjectives": ["Students will complete a 5-row trace table identifying final accumulator output."],
+    "materials": ["Trace-table templates", "Tier 1 Guided Loop Sheet", "Tier 2 Nested Loop Sheet"],
+    "engage": {
+      "teacherAction": "Show a short receipt total loop that outputs $0$ and ask why.",
+      "studentAction": "Spot initialization or termination flaws."
+    },
+    "explore": {
+      "teacherAction": "Assign a `FOR` loop counting even scores.",
+      "studentAction": "Record `i`, `score`, and `total` after each pass."
+    },
+    "explain": {
+      "teacherAction": "Formalize trace-table columns and condition exit checks.",
+      "studentAction": "Compare hand-traced values against expected outputs."
+    },
+    "elaborate": {
+      "tier1Support": "Pre-filled `i` column for single `WHILE` loops.",
+      "tier2Challenge": "Sentinel-controlled loops with boolean flags.",
+      "groupActivity": "Code-review swap: one student writes pseudocode, partner dry-runs.",
+      "studentAction": "Submit completed trace grid."
+    },
+    "evaluate": {
+      "teacherAction": "Review final output column for off-by-one errors.",
+      "exitTicket": "Trace `sum = 0; FOR i = 1 TO 3: sum = sum + i * 2`."
+    },
+    "practiceGrid": {
+      "example": "i=1→2, i=2→6, output=6",
+      "problem1": "Trace `count` for array `[4, 9, 2, 7]` with threshold 5.",
+      "problem2": "Find the bug in a `REPEAT...UNTIL` accumulator.",
+      "helperGuide": "Update row only when a variable changes."
+    }
+  }
+]
